@@ -1,0 +1,23 @@
+import "./App.css";
+
+import Mainlayout from "./layouts/mainlayout";
+import Searchpage from "./pages/Searchpage";
+import Messages from "./pages/Message";
+import Roommates from "./pages/Rommates";
+
+import { Route, Routes } from "react-router";
+
+function App()
+{
+    return (
+        <Mainlayout>
+            <Routes>
+                <Route path="/search" element={<Searchpage/>}/>
+                <Route path="/rommates" element={<Roommates/>}/>
+                <Route path="/message" element={<Messages/>}/>
+            </Routes>
+        </Mainlayout>
+    );
+}
+
+export default App;
