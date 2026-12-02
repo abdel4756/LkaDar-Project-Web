@@ -1,5 +1,11 @@
+
+import { useNavigate } from "react-router";
+
 export default function Cards({ roomate })
 {
+
+    const navigate = useNavigate();
+
     return (
         <article className="border border-border bg-surface p-5 rounded-xl">
             <div className="flex items-center gap-4">
@@ -44,6 +50,7 @@ export default function Cards({ roomate })
 
             <button
                 type="button"
+                onClick={() => navigate('/rommates/' + roomate.id)}
                 className="bg-accent py-3 text-white rounded-lg mt-5 w-full hover:bg-accent/90 transition-colors cursor-pointer"
             >
                 View Profile

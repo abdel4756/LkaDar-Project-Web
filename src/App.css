@@ -8,6 +8,7 @@
     --color-foreground: #18211C;
     --color-muted: #606B64;
     --color-border: #DCE5DE;
+    --color-forest: #103426;
 }
 
 @layer base {
