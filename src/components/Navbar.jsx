@@ -1,7 +1,11 @@
 import { NavLink } from "react-router";
+import { useState } from "react";
+import { UserRound } from "lucide-react";
 
 export default function Nvbar()
 {
+    const [isOpen, setIsopen] = useState(false);
+
     return (
         <header className="border-b border-border bg-background">
             <nav className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-5">
@@ -44,6 +48,21 @@ export default function Nvbar()
                     >
                         Roommates
                     </NavLink>
+                    
+                    <div className="relative">
+                        <button type="button"
+                                className="bg-forest text-white rounded-full p-2 cursor-pointer"
+                                onClick={() => setIsopen(!isOpen)}> 
+                                <UserRound size={20}/>
+                        </button>
+                        {isOpen && (
+                            <div className="absolute right-0 mt-2 w-40 bg-surface border border-border rounded-lg p-4">
+                                    <p>My profile</p>
+                                    <p>Logout</p>
+
+                            </div>
+                        )}
+                    </div>
 
                 </div>
             </nav>
